@@ -1,5 +1,6 @@
 # 1. Analyseren
 Iedereen in het team heeft zijn eigen aandeel aan de [Styleguide website](https://kaankalmi.github.io/look-and-feel-living-styleguide/) om daar ook de custom properties aan te geven. Mijn deel zijn de 'buttons' en de 'forms'. Ik heb hierbij ook meegeholpen met de kleuren.
+Had hiervoor nog niet echt met custom properties gewerkt :)
 
 ### **Veel voorkomende elementen:**
 
@@ -31,3 +32,11 @@ Hier zijn voorbeelden van hoe de custom properties zijn toegepast op de buttons 
 
 ### Structuur CSS
 
+Ik probeer altijd DRY conventies te gebruiken om mijn leven makkelijker te maken. 
+Hierbij een voorbeeld.
+
+<img width="434" alt="Scherm­afbeelding 2023-11-23 om 17 14 07" src="https://github.com/Anna-Kyra/look-and-feel-custom-properties/assets/144000242/b0ee0fa2-6469-4460-8436-01dd863bb07b">
+
+[Permalink](https://github.com/KaanKalmi/look-and-feel-living-styleguide/blob/c77cec4bec28da8d63a5b0cb7508b71b7c6fd679/css/05button.css#L13-L58)
+
+ 
