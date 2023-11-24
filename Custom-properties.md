@@ -1,5 +1,5 @@
 # 1. Analyseren
-Iedereen in het team heeft zijn eigen aandeel aan de [Styleguide website](https://kaankalmi.github.io/look-and-feel-living-styleguide/) om daar ook de custom properties aan te geven. Mijn deel zijn de 'buttons' en de 'forms'. Ik heb hierbij ook meegeholpen met de kleuren.
+Iedereen in het team heeft zijn eigen aandeel aan de [Styleguide website](https://kaankalmi.github.io/look-and-feel-living-styleguide/) om daar ook de custom properties aan te geven. Mijn deel zijn de 'buttons' en de 'forms'.
 Had hiervoor nog niet echt met custom properties gewerkt :)
 
 ### **Veel voorkomende elementen:**
